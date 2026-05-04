@@ -10,3 +10,5 @@ deno.lock
 # misc
 .DS_Store
 .obsidian
+node_modules
+*/node_modules
