@@ -220,6 +220,9 @@ export type Database = {
           full_name: string | null
           id: string
           payment_method: Json | null
+          email: string
+          role: string
+          created_at: string
         }
         Insert: {
           avatar_url?: string | null
@@ -227,6 +230,9 @@ export type Database = {
           full_name?: string | null
           id: string
           payment_method?: Json | null
+          email?: string
+          role?: string
+          created_at?: string
         }
         Update: {
           avatar_url?: string | null
@@ -234,6 +240,9 @@ export type Database = {
           full_name?: string | null
           id?: string
           payment_method?: Json | null
+          email?: string
+          role?: string
+          created_at?: string
         }
         Relationships: []
       }
@@ -270,27 +279,7 @@ export type Database = {
         }
         Relationships: []
       }
-      users: {
-        Row: {
-          id: string
-          email: string
-          role: string
-          created_at: string
-        }
-        Insert: {
-          id: string
-          email: string
-          role?: string
-          created_at?: string
-        }
-        Update: {
-          id?: string
-          email?: string
-          role?: string
-          created_at?: string
-        }
-        Relationships: []
-      }
+
     }
     Views: {
       [_ in never]: never

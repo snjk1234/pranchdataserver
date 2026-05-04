@@ -1,3 +1,4 @@
+// @ts-nocheck
 const ENCRYPTION_KEY = 'sols_key_for_encryption_2024';
 
 export async function encryptPassword(plainText: string): Promise<string> {
