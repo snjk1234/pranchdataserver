@@ -1,70 +1,36 @@
-# Production MVP Boilerplate
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## 👉 [See documentation to get started](https://resources.devtodollars.com/docs) 👈
-- [Flutter Demo](https://flutter.devtodollars.com)
-- [NextJS Demo](https://nextjs.devtodollars.com)
-- Building a startup? [Join the tech founder community](https://discord.gg/6q63Xa6SEB)
+## Getting Started
 
-## What's Included:
+First, run the development server:
 
-### Mobile / Desktop / Web App ([Flutter](./flutter/README.md))
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
 
-- State Management ([riverpod](https://pub.dev/packages/riverpod))
-- Routing ([go_router](https://pub.dev/packages/go_router))
-- Payments with Stripe
-- Authentication with Supabase
-- 🚧 [Frontend Tests](https://github.com/devtodollars/flutter-supabase-production-template/issues/4) 🚧
-- 🚧 [Adjustable Theme](https://github.com/devtodollars/startup-boilerplate/issues/40) 🚧
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-### Landing Page / Web App ([NextJS](./nextjs/README.md))
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-- App Router
-- Typescript
-- Payments with Stripe
-- Authentication with Supabase
-- 🚧 [Landing Page Template](https://github.com/devtodollars/startup-boilerplate/issues/54) 🚧
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-### Backend ([Supabase](./supabase/README.md))
+## Learn More
 
--  Authentication
-  - Email + PW
-  - SSO (Google, Github, etc.)
-- Fully configured for local development from day one
-- 🚧 [backend tests](https://github.com/devtodollars/flutter-supabase-production-template/issues/16) 🚧
-- Test
-### Analytics ([Posthog](https://posthog.com/))
+To learn more about Next.js, take a look at the following resources:
 
-- Unified analytics across frontend and backend based on `user_id`
-  - Frontend analytics comes pre-installed for iOS, Android, Web, and MacOS
-  - Backend analytics installed and linked to frontend analytics
-- Basic events captured:
-  - `user signs in`
-  - `user signs up`
-  - `user deletes account`
-  - `user starts checkout`
-  - `user opens billing portal`
-  - `user completes checkout`
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-### Payments ([Stripe](https://stripe.com/en-ca))
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-- Stripe fully setup and works with one-time payments and subscriptions
-  - `stripe` table to store `stripe_customer_id` and current `active_products`
-  - Stripe webhook to sync user subscriptions from stripe to supabase
-  - Deno function to retrieve the billing portal url or a checkout session url which works with the `payments_screen`
+## Deploy on Vercel
 
-### Release ([Github Actions](https://github.com/features/actions))
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-- Script to `bumpversion.sh` following semantic versioning
-- Deploys a web preview on Netlify for every PR
-- Publishing pipeline to publish to Netlify and to publish supabase functions
-- 🚧 [Automated Mobile Publishing](https://github.com/devtodollars/flutter-supabase-production-template/issues/22) 🚧
-
-### Emails ([Loops.so](https://loops.so))
-
-- Send transactional emails with Loops.so
-- Template-based emails with variable support
-- Contact management and event-triggered campaigns
-- Built-in analytics and deliverability tracking
-
-### 🚧 [Error Monitoring](https://github.com/devtodollars/flutter-supabase-production-template/issues/18) ([Sentry](https://sentry.io/welcome/)) 🚧
-
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

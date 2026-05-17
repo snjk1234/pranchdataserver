@@ -1,0 +1,147 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fcfcfc; /* Classic clean slate white */
+  --foreground: #09090b; /* Crisp dark zinc */
+  --font-sans: var(--font-cairo), var(--font-outfit), system-ui, sans-serif;
+  --font-mono: var(--font-outfit), var(--font-mono), monospace;
+  
+  /* Fine borders */
+  --border-color: #e4e4e7; /* Zinc-200 */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+  
+  /* Clean animations */
+  --animate-fadeIn: fadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-slideInLeft: slideInLeft 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* Elegant scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(161, 161, 170, 0.3);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(161, 161, 170, 0.5);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+/* Dark mode preferences - Pure Minimalistic Dark Zinc */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #09090b; /* Zinc-950 black */
+    --foreground: #f4f4f5; /* Zinc-100 white */
+    --border-color: #27272a; /* Zinc-800 */
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: rgba(63, 63, 70, 0.4);
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(63, 63, 70, 0.6);
+  }
+}
+
+/* Minimalist corporate premium card states */
+.premium-card {
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease;
+}
+
+.dark .premium-card {
+  background: #18181b; /* Zinc-900 */
+  border: 1px solid var(--border-color);
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.2);
+}
+
+@media (prefers-color-scheme: dark) {
+  .premium-card {
+    background: #18181b; /* Zinc-900 */
+    border: 1px solid var(--border-color);
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.2);
+  }
+}
+
+.premium-card:hover {
+  border-color: #a1a1aa; /* Zinc-400 */
+}
+
+.dark .premium-card:hover {
+  border-color: #52525b; /* Zinc-600 */
+}
+
+@media (prefers-color-scheme: dark) {
+  .premium-card:hover {
+    border-color: #52525b; /* Zinc-600 */
+  }
+}
+
+/* Micro-interactive active scales */
+button, 
+.interactive-action {
+  transition: all 0.15s ease;
+}
+
+button:active, 
+.interactive-action:active {
+  transform: scale(0.98);
+}
+
+/* Simple indicators (no pulsing rings) */
+.neon-pulse-green,
+.neon-pulse-indigo,
+.neon-pulse-rose {
+  box-shadow: none !important;
+  animation: none !important;
+}
+
+.animate-fadeIn {
+  animation: var(--animate-fadeIn);
+}
+
+.animate-slideInLeft {
+  animation: var(--animate-slideInLeft);
+}
